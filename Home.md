@@ -1,6 +1,13 @@
-Profile-Flow
+# Profile-Flow
 
 Bienvenido a la wiki de **Profile-Flow Arquitectura**.  
+Este proyecto es una **plataforma de gestión de vacantes laborales** desarrollada con **Django (backend)** y **React (frontend)**. Permite a los **reclutadores** publicar, editar y eliminar ofertas de empleo, mientras que los **usuarios registrados** pueden explorar detalles de cada vacante.
+
+El sistema incluye:
+- Autenticación mediante tokens (Django REST Framework).
+- Control de permisos para operaciones sensibles.
+- Un frontend interactivo construido con React y React Router.
+- Interacción entre frontend y backend a través de peticiones HTTP seguras.
 Aquí documentamos las decisiones técnicas, patrones de diseño y aprendizajes obtenidos durante el **Taller 01 - Grupos**.
 
 ## Contenido
