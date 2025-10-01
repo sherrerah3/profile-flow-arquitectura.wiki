@@ -1,4 +1,4 @@
-````markdown
+
 # Inversión de Dependencias (DIP) - Aplicación en Jobs
 
 ## **Descripción del Principio**
