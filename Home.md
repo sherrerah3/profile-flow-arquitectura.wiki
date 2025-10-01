@@ -17,7 +17,6 @@ Aquí documentamos las decisiones técnicas, patrones de diseño y aprendizajes 
 - [Actividad 3: Inversión de Dependencias (DIP)](https://github.com/sherrerah3/profile-flow-arquitectura/wiki/Inversion-de-Dependencias)
 - [Actividad 4: Patrón de Diseño en Python](https://github.com/sherrerah3/profile-flow-arquitectura/wiki/Patrones-de-Dise%C3%B1o-de-Python)
 - [Actividad 5: Patrones de Diseño en Django](https://github.com/sherrerah3/profile-flow-arquitectura/wiki/Patrones-de-dise%C3%B1o-de-Django)
-- [BONO: Nueva funcionalidad]()
 
 ---
 Este espacio sirve como guía de referencia rápida para entender las mejoras introducidas en el sistema y el proceso de toma de decisiones detrás de cada actividad.
