@@ -14,7 +14,7 @@ Se crearon modelos independientes:
 - Location → define ubicaciones únicas.  
 - Job → ahora tiene llaves foráneas a Company y Location.
 
-2) Vistas CRUD
+2) **Vistas CRUD**
 
 Se implementaron vistas CRUD (Create, Read, Update, Delete) para manejar el ciclo de vida de las vacantes.
 
