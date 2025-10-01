@@ -5,12 +5,12 @@ Aquí documentamos las decisiones técnicas, patrones de diseño y aprendizajes 
 
 ## Contenido
 
-- [Actividad 1: Nuevo repositorio en GitHub](01_autocritica.md)
-- [Actividad 2: Revisión autocrítica de calidad](01_autocritica.md)
-- [Actividad 3: Inversión de Dependencias (DIP)](02_inversion_dependencias.md)
-- [Actividad 4: Patrón de Diseño en Python](03_patron_python.md)
-- [Actividad 5: Patrones de Diseño en Django](04_patrones_django.md)
-- [BONO: Nueva funcionalidad](05_bono_funcionalidad.md)
+- Actividad 1: Este es el nuevo repositorio, el original es este: [Repo Original](https://github.com/TeoVH/profile-flow)
+- [Actividad 2: Revisión autocrítica de calidad]()
+- [Actividad 3: Inversión de Dependencias (DIP)]()
+- [Actividad 4: Patrón de Diseño en Python]()
+- [Actividad 5: Patrones de Diseño en Django]()
+- [BONO: Nueva funcionalidad]()
 
 ---
 Este espacio sirve como guía de referencia rápida para entender las mejoras introducidas en el sistema y el proceso de toma de decisiones detrás de cada actividad.
